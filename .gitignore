@@ -1,0 +1,16 @@
+# Swift Package Manager build artifacts
+.build/
+.swiftpm/
+*.xcodeproj
+
+# Xcode
+xcuserdata/
+DerivedData/
+
+# macOS
+.DS_Store
+
+# Local test/decision-file scratch that hook scripts create via mktemp
+# (these live in $TMPDIR, not the repo, but ignored here too just in case
+# someone points TMPDIR at the checkout during local testing)
+*.XXXXXX
