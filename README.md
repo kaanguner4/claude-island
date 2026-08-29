@@ -137,6 +137,8 @@ Not yet finalized — treat this repo as "all rights reserved, source visible" u
 
 ## Testing
 
+> **Note:** Copy the commands below exactly. If your terminal shows a `dquote>` prompt after pasting, a quote character got dropped or converted to a "smart quote" during copy — press `Ctrl+C` to cancel the line, then retype/paste it again (macOS System Settings → Keyboard → Text Input → Edit → turn off "Smart Quotes" if this keeps happening).
+
 ```bash
 ~/.local/bin/claude-island --force-show --state completed --title "Done!" --message "Everything is ready"
 ~/.local/bin/claude-island --force-show --state waiting --title "Still cooking" --message "Tests are running in the background"
